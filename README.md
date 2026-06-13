@@ -113,12 +113,20 @@ This project demonstrates:
 * Payment Gateway Integration
 
 ---
+## 👨‍💻 Developer
 
-## Author
+**Simon Lamsal**  
+Bachelor of Information Technology (BIT)  
 
-Simon Lamsal
+### Social Links
 
-Bachelor of Information Technology (BIT)
+🔗 GitHub: https://github.com/simonlamsal7
+
+🔗 Facebook: https://www.facebook.com/simon.lamsal.58/
+
+🔗 Instagram: https://www.instagram.com/sea_monnn7/
+
+🔗 X (Twitter): https://x.com/SimonLamsal777
 
 ---
 
